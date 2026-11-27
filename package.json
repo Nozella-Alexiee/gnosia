@@ -1,0 +1,16 @@
+{
+  "name": "gnosia",
+  "private": true,
+  "type": "module",
+  "main": "server.js",
+  "description": "GNOSIA — Node.js (Fastify) + React 19 + MySQL. Ready for Hostinger Node.js Web Apps.",
+  "scripts": {
+    "build": "node scripts/build-hostinger.mjs",
+    "start": "node server.js",
+    "seed": "node backend-node/dist/seed/index.js",
+    "zip:hostinger": "bash scripts/make-hostinger-zip.sh"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
